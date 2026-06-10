@@ -1,20 +1,30 @@
-# URL Shortener
+# URL Shortener in C++
 
-A C++ URL Shortener built using Hash Tables.
+A simple URL shortening system built using C++ and STL.
 
 ## Features
 
-- URL shortening
-- URL retrieval
-- Click analytics
-- Persistent file storage
+- Generate short URLs
+- Retrieve original URLs
+- Click tracking
+- File-based persistence
 
-## DSA Used
+## Data Structures Used
 
-- Hash Table (unordered_map)
-- String Processing
+- unordered_map
+- string
+- file handling
 
-## Complexity
+## Concepts
 
-Insertion: O(1)
-Lookup: O(1)"# url-shortener-cpp" 
+- Hashing
+- Key-value storage
+- Persistent storage
+- Object-oriented programming
+
+## Future Improvements
+
+- Custom aliases
+- URL expiration
+- Analytics dashboard
+- Collision handling improvements
